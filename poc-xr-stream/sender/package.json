@@ -1,0 +1,12 @@
+{
+  "name": "poc-xr-stream-sender",
+  "version": "1.0.0",
+  "description": "WebRTC webcam sender for XR streaming POC",
+  "scripts": {
+    "start": "npx serve . -l 3000 --no-clipboard",
+    "dev": "npx serve . -l 3000 --no-clipboard"
+  },
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XR Stream — Sender</title>
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>XR Stream Sender</h1>
+
+    <!-- ── Config ──────────────────────────────────────────────── -->
+    <section class="config">
+      <label>
+        Signaling URL
+        <input id="signalingUrl" type="text" value="ws://localhost:8080" />
+      </label>
+      <label>
+        Room
+        <input id="roomId" type="text" value="demo" />
+      </label>
+    </section>
+
+    <!-- ── Controls ────────────────────────────────────────────── -->
+    <section class="controls">
+      <button id="btnCamera">Start Camera</button>
+      <button id="btnConnect" disabled>Connect</button>
+    </section>
+
+    <!-- ── Status ──────────────────────────────────────────────── -->
+    <p class="status">
+      Camera: <span id="cameraStatus">off</span> &nbsp;|&nbsp;
+      Signaling: <span id="signalingStatus">disconnected</span> &nbsp;|&nbsp;
+      WebRTC: <span id="webrtcStatus">new</span>
+    </p>
+
+    <!-- ── Video preview ───────────────────────────────────────── -->
+    <video id="localVideo" autoplay playsinline muted></video>
+
+    <!-- ── Stats (optional) ────────────────────────────────────── -->
+    <details class="stats-panel">
+      <summary>Stats</summary>
+      <pre id="statsOutput">No stats yet</pre>
+    </details>
+  </div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

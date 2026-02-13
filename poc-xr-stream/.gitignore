@@ -1,0 +1,39 @@
+# ── Node.js ──────────────────────────────────────────────────────────────────
+node_modules/
+package-lock.json
+
+# ── Unity ────────────────────────────────────────────────────────────────────
+# Folders
+receiver/[Ll]ibrary/
+receiver/[Tt]emp/
+receiver/[Oo]bj/
+receiver/[Bb]uild/
+receiver/[Bb]uilds/
+receiver/[Ll]ogs/
+receiver/[Uu]ser[Ss]ettings/
+receiver/[Mm]emoryCaptures/
+receiver/[Rr]ecordings/
+
+# Asset meta files (keep .meta files — Unity needs them)
+# But ignore OS / IDE files
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Unity generated
+receiver/Assets/Plugins/Editor/JetBrains*
+
+# ── IDE ──────────────────────────────────────────────────────────────────────
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+.idea/
+
+# ── OS ───────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini

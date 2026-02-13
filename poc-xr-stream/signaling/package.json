@@ -1,0 +1,12 @@
+{
+  "name": "poc-xr-stream-signaling",
+  "version": "1.0.0",
+  "description": "Minimal WebRTC signaling server for XR streaming POC",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
